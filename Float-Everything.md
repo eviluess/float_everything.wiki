@@ -1,0 +1,55 @@
+# Features
+
+* Force the screen to the desired orientation (as long as the device supports)
+* Add multiple widgets on to the screen
+
+Introduction
+
+Disable the Auto-Rotate feature of your newly bought an Android Phone?
+
+Everyone knows why
+
+-- When you're playing Android phone in bed, the rotation is totally wrong.
+
+Now you can force the screen to the desired orientation by a single click on the floating buttons activated via pressing the volume key anywhere!
+
+Besides, this can also allow you FLOATING WIDGETS!
+
+Floating Widgets on Android 4.0.3 and below requires Root Access!
+
+# History and Downloads
+
+[Click to download](https://github.com/eviluess/float_everything/tree/master/release)
+
+v1.0.0
+
+* 可定制屏幕的转向
+* 可通过音量键激活悬浮按键来控制方向
+
+屏幕截图
+
+![](https://github.com/eviluess/float_everything/blob/master/release/main-activity.jpg)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/Screenshot_2013-07-21-00-19-25.png)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/Screenshot_2013-07-21-02-13-57.png)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/Screenshot_2013-07-21-15-29-42.png)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/Screenshot_2013-07-21-15-51-31.png)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/Screenshot_2013-07-21-15-52-06.png)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/Screenshot_2013-07-21-16-13-54.png)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/Screenshot_2013-07-21-16-57-38.png)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/Screenshot_2013-07-21-17-06-30.png)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/Screenshot_2013-07-21-17-17-51.png)
+
+![](https://github.com/eviluess/float_everything/blob/master/release/floating_widgets_ongb.png)
+
+只有在Android 4.1一下才需要root，且会提示安装BusyBox：
+
+![](https://github.com/eviluess/float_everything/blob/master/release/busybox.png)
