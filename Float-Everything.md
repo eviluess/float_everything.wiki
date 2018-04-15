@@ -61,9 +61,11 @@ v1.0.0
 
 ----------------------
 
-If you have any question, including the download URL, please contact me.
+If you have any question, please contact me.
 
 Facebook: eviluess@qq.com
+
+Twitter: eviluess
 
 E-Mail: eviluess@hotmail.com / eviluess@qq.com
 
