@@ -58,3 +58,19 @@ v1.0.0
 **And BusyBox will be prompted to install:**
 
 ![](https://github.com/eviluess/float_everything/blob/master/release/busybox.png)
+
+----------------------
+
+If you have any question, including the download URL, please contact me.
+
+Facebook: eviluess@qq.com
+
+E-Mail: eviluess@hotmail.com / eviluess@qq.com
+
+WeChat: eviluess
+
+QQ: 1378820676
+
+LINE: eviluess ![Or via QR Code](https://github.com/eviluess/uem4lass/raw/master/line.jpg)
+
+Donate via Paylay:  [$1](https://www.paypal.me/Eviluess/1usd) / [$2](https://www.paypal.me/Eviluess/2usd) / [$5](https://www.paypal.me/Eviluess/5usd) / [$10](https://www.paypal.me/Eviluess/10usd)
