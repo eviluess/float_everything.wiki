@@ -3,7 +3,7 @@
 * Force the screen to the desired orientation (as long as the device supports)
 * Add multiple widgets on to the screen
 
-Introduction
+# Introduction
 
 Disable the Auto-Rotate feature of your newly bought an Android Phone?
 
