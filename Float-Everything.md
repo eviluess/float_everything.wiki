@@ -53,6 +53,8 @@ v1.0.0
 
 ![](https://github.com/eviluess/float_everything/blob/master/release/floating_widgets_ongb.png)
 
-只有在Android 4.1一下才需要root，且会提示安装BusyBox：
+**Floating Widgets on Android 4.0.3 and below requires Root Access.**
+
+**And BusyBox will be prompted to install:**
 
 ![](https://github.com/eviluess/float_everything/blob/master/release/busybox.png)
