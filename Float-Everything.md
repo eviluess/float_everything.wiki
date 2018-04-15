@@ -23,10 +23,13 @@ Floating Widgets on Android 4.0.3 and below requires Root Access!
 
 v1.0.0
 
-* 可定制屏幕的转向
-* 可通过音量键激活悬浮按键来控制方向
+* Forcing the screen to the desired orientation
+* Adding widgets onto the screen
+* Switching Widgets
+* Setting the transparency of the floating control and widgets
+* Each widget can have its own resizing status
 
-屏幕截图
+**Screenshots**
 
 ![](https://github.com/eviluess/float_everything/blob/master/release/main-activity.jpg)
 
