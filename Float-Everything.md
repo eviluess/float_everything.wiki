@@ -21,9 +21,13 @@ Floating Widgets on Android 4.0.3 and below requires Root Access!
 
 [Click to download](https://github.com/eviluess/float_everything/tree/master/release)
 
+v1.1.1
+
+* Support New Android API
+
 v1.1.0
 
-* Long Press the "Cloud" icon can hide the controls so that he widget can be displayed as an layout component on the screen.
+* Long Press the "Cloud" icon can hide the controls so that the widget can be displayed as a layout component on the screen.
 
 v1.0.0
 
