@@ -21,6 +21,10 @@ Floating Widgets on Android 4.0.3 and below requires Root Access!
 
 [Click to download](https://github.com/eviluess/float_everything/tree/master/release)
 
+v1.1.2
+
+* Fix issue that the self-update will fail even the is accessible
+
 v1.1.1
 
 * Support New Android API
